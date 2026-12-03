@@ -1,5 +1,7 @@
 # 4-Channel DMA Controller (Verilog) with C Driver and Testbenches
 
+![tests](https://github.com/gkarthik04/dma-controller/actions/workflows/tests.yml/badge.svg)
+
 A DMA controller that copies 32-bit words inside a 256-word memory. Four channels share one memory
 port through a round-robin arbiter and are programmed over an APB register interface.
 Verified in simulation with Python (cocotb) tests, and with a C driver run against the RTL in
